@@ -36,7 +36,7 @@ This project analyzes the MIT-BIH Atrial Fibrillation Database to detect atrial 
 
 ## 🗂️ Project Structure
 ```
-├── 427_Project (3).ipynb      # Main Jupyter notebook (all code & analysis)
+├── main.ipynb      # Main Jupyter notebook (all code & analysis)
 ├── README.md                  # This file
 ├── mit-bih-atrial-fibrillation-database-1.0.0.zip  # Raw dataset (ignored by git)
 ├── afdb/                      # Extracted ECG files (ignored by git)
